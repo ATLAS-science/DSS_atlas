@@ -1,0 +1,7 @@
+# DSS 2018 (4th DSS), held with ACSOS (ICAC) 2018
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Identifying Changed or Sick Resources from Logs | Ashot N. Harutyunyan {Ashot N. Harutyunyan Dblphixcihb}; Arnak V. Poghosyan {Arnak V. Poghosyan Dblpbddxdhgf}; Naira Grigoryan {Naira Grigoryan Dblpcfxjccf}; Nicholas Kushmerick {Nicholas Kushmerick Dblpadxfba}; Harutyun Beybutyan {Harutyun Beybutyan Dblpcdcxjfjd}
+Visions and Challenges in Managing and Preserving Data to Measure Quality of Life | Vero Estrada-Galiñanes {Vero Estrada-Galiñanes Dblpbhxhghd}; Katarzyna Wac {Katarzyna Wac Dblphjxggdf}
+A Tool for Online Experiment-Driven Adaptation | Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}; Ali Naci Uysal {Ali Naci Uysal Dblpcdcxjfjb}; Christian Prehofer {Christian Prehofer Dblppxcprehofer}; Tomás Bures {Tomás Bures Dblpdixbfac}

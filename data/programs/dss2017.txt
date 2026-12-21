@@ -1,0 +1,7 @@
+# DSS 2017 (3rd DSS), held with SASO 2017
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Predicting Coalition Formation in South China Sea Disputes: An Analysis with an Agent-Based Model | Li Ding {Li Ding Dblplxliding}
+Instance-Based Learning for Hybrid Planning | Ashutosh Pandey {Ashutosh Pandey Dblpfgxhgfayc}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}; David Garlan {David Garlan Dblpabxccab}
+Towards Large-Scale Material-Integrated Computing: Self-Adaptive Materials and Agents | Stefan Bosse {Stefan Bosse Dblpgbxbjad}; Dirk Lehmhus {Dirk Lehmhus Dblpbijxcegf}

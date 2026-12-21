@@ -1,0 +1,8 @@
+# DSS 2015 (1st DSS), held with FiCloud 2015
+# source: dblp (conf/ficloud) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Learn by Examples How to Link the Internet of Things and the Cloud Computing Paradigms: A Fully Working Proof of Concept | Antonio Marsico {Antonio Marsico Dblpbhaxhghf}; Attilio Broglio {Attilio Broglio Dblphgxiifb}; Massimo Vecchio {Massimo Vecchio Dblpadxegie}; Federico Michele Facca {Federico Michele Facca Dblpfxfedericomichelefacca}
+Privacy Preservation in Ubiquitous Network | Swarnali Hazra {Swarnali Hazra Dblpbcexdgfc}; S. K. Setua {S. K. Setua Dblpbcexdgag}
+Design and Development of Integrated, Secured and Intelligent Architecture for Internet of Things and Cloud Computing | T. Daisy Premila Bai {T. Daisy Premila Bai Dblpbhaxhged}; S. Albert Rabara {S. Albert Rabara Dblpgaxedjj}
+Distributed Cloud Bursting Model Based on Peer-to-Peer Overlay | Andrii Zhygmanovskyi {Andrii Zhygmanovskyi Dblpbddxcdbi}; Norihiko Yoshida {Norihiko Yoshida Dblpdixgigc}

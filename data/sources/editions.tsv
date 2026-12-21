@@ -1,0 +1,6 @@
+# One row per edition of DSS. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2015	1	ficloud	August 24-26, 2015	Rome, Italy	https://ieeexplore.ieee.org/xpl/conhome/7299748/proceeding
+2	2016	2	saso	September 12-16, 2016	Augsburg, Germany	https://ieeexplore.ieee.org/xpl/conhome/7784661/proceeding
+3	2017	3	saso	September 18-22, 2017	Tucson, AZ, USA	https://ieeexplore.ieee.org/xpl/conhome/8063634/proceeding
+4	2018	4	icac	September 3-7, 2018	Trento, Italy	https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding

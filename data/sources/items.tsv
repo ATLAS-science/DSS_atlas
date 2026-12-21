@@ -1,0 +1,15 @@
+# One row per programme item of DSS. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2015	paper	Learn by Examples How to Link the Internet of Things and the Cloud Computing Paradigms: A Fully Working Proof of Concept	Antonio Marsico#170/7675;Attilio Broglio#76/8851;Massimo Vecchio#03/4684;Federico Michele Facca#f/FedericoMicheleFacca	dblp:conf/ficloud/MarsicoBVF15
+2015	paper	Privacy Preservation in Ubiquitous Network	Swarnali Hazra#124/3652;S. K. Setua#124/3606	dblp:conf/ficloud/HazraS15
+2015	paper	Design and Development of Integrated, Secured and Intelligent Architecture for Internet of Things and Cloud Computing	T. Daisy Premila Bai#170/7643;S. Albert Rabara#60/4399	dblp:conf/ficloud/BaiR15
+2015	paper	Distributed Cloud Bursting Model Based on Peer-to-Peer Overlay	Andrii Zhygmanovskyi#133/2318;Norihiko Yoshida#38/6862	dblp:conf/ficloud/ZhygmanovskyiY15
+2016	paper	Distributed Machine Learning with Self-Organizing Mobile Agents for Earthquake Monitoring	Stefan Bosse#61/1903	dblp:conf/saso/Bosse16
+2016	paper	Logistic Regression Multinomial for Arrhythmia Detection	Omar Behadada#25/7706;Marcello Trovati#152/2638;Mohammed Amine Chikh#99/9862;Nik Bessis#87/3687;Yannis Korkontzelos#90/1717	dblp:conf/saso/BehadadaTCBK16
+2016	paper	Sustainable Consumerism via Self-Regulation	Johannes Klinglmayr#40/10062;Bernhard Bergmair#199/3855;Evangelos Pournaras#32/3755	dblp:conf/saso/KlinglmayrBP16
+2017	paper	Predicting Coalition Formation in South China Sea Disputes: An Analysis with an Agent-Based Model	Li Ding#l/LiDing	dblp:conf/saso/Ding17
+2017	paper	Instance-Based Learning for Hybrid Planning	Ashutosh Pandey#56/7650-2;Bradley R. Schmerl#15/3453;David Garlan#01/2201	dblp:conf/saso/0002SG17
+2017	paper	Towards Large-Scale Material-Integrated Computing: Self-Adaptive Materials and Agents	Stefan Bosse#61/1903;Dirk Lehmhus#189/2465	dblp:conf/saso/BosseL17
+2018	paper	Identifying Changed or Sick Resources from Logs	Ashot N. Harutyunyan#78/2871;Arnak V. Poghosyan#133/3765;Naira Grigoryan#25/9225;Nicholas Kushmerick#03/510;Harutyun Beybutyan#232/9593	dblp:conf/saso/HarutyunyanPGKB18
+2018	paper	Visions and Challenges in Managing and Preserving Data to Measure Quality of Life	Vero Estrada-Galiñanes#17/7673;Katarzyna Wac#79/6635	dblp:conf/saso/Estrada-Galinanes18
+2018	paper	A Tool for Online Experiment-Driven Adaptation	Ilias Gerostathopoulos#130/4959;Ali Naci Uysal#232/9591;Christian Prehofer#p/CPrehofer;Tomás Bures#38/1502	dblp:conf/saso/Gerostathopoulos18

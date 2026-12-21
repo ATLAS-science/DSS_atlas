@@ -1,0 +1,7 @@
+# DSS 2016 (2nd DSS), held with SASO 2016
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Distributed Machine Learning with Self-Organizing Mobile Agents for Earthquake Monitoring | Stefan Bosse {Stefan Bosse Dblpgbxbjad}
+Logistic Regression Multinomial for Arrhythmia Detection | Omar Behadada {Omar Behadada Dblpcfxhhag}; Marcello Trovati {Marcello Trovati Dblpbfcxcgdi}; Mohammed Amine Chikh {Mohammed Amine Chikh Dblpjjxjigc}; Nik Bessis {Nik Bessis Dblpihxdgih}; Yannis Korkontzelos {Yannis Korkontzelos Dblpjaxbhbh}
+Sustainable Consumerism via Self-Regulation | Johannes Klinglmayr {Johannes Klinglmayr Dblpeaxbaagc}; Bernhard Bergmair {Bernhard Bergmair Dblpbjjxdiff}; Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}

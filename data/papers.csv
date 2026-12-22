@@ -1,14 +1,14 @@
-edition,year,kind,title,people,session,programme
-1,2015,paper,Learn by Examples How to Link the Internet of Things and the Cloud Computing Paradigms: A Fully Working Proof of Concept,Antonio Marsico; Attilio Broglio; Massimo Vecchio; Federico Michele Facca,,dss2015.txt
-1,2015,paper,Privacy Preservation in Ubiquitous Network,Swarnali Hazra; S. K. Setua,,dss2015.txt
-1,2015,paper,"Design and Development of Integrated, Secured and Intelligent Architecture for Internet of Things and Cloud Computing",T. Daisy Premila Bai; S. Albert Rabara,,dss2015.txt
-1,2015,paper,Distributed Cloud Bursting Model Based on Peer-to-Peer Overlay,Andrii Zhygmanovskyi; Norihiko Yoshida,,dss2015.txt
-2,2016,paper,Distributed Machine Learning with Self-Organizing Mobile Agents for Earthquake Monitoring,Stefan Bosse,,dss2016.txt
-2,2016,paper,Logistic Regression Multinomial for Arrhythmia Detection,Omar Behadada; Marcello Trovati; Mohammed Amine Chikh; Nik Bessis; Yannis Korkontzelos,,dss2016.txt
-2,2016,paper,Sustainable Consumerism via Self-Regulation,Johannes Klinglmayr; Bernhard Bergmair; Evangelos Pournaras,,dss2016.txt
-3,2017,paper,Predicting Coalition Formation in South China Sea Disputes: An Analysis with an Agent-Based Model,Li Ding,,dss2017.txt
-3,2017,paper,Instance-Based Learning for Hybrid Planning,Ashutosh Pandey; Bradley R. Schmerl; David Garlan,,dss2017.txt
-3,2017,paper,Towards Large-Scale Material-Integrated Computing: Self-Adaptive Materials and Agents,Stefan Bosse; Dirk Lehmhus,,dss2017.txt
-4,2018,paper,Identifying Changed or Sick Resources from Logs,Ashot N. Harutyunyan; Arnak V. Poghosyan; Naira Grigoryan; Nicholas Kushmerick; Harutyun Beybutyan,,dss2018.txt
-4,2018,paper,Visions and Challenges in Managing and Preserving Data to Measure Quality of Life,Vero Estrada-Galiñanes; Katarzyna Wac,,dss2018.txt
-4,2018,paper,A Tool for Online Experiment-Driven Adaptation,Ilias Gerostathopoulos; Ali Naci Uysal; Christian Prehofer; Tomás Bures,,dss2018.txt
+edition,year,kind,title,people,session,track,programme
+1,2015,paper,Learn by Examples How to Link the Internet of Things and the Cloud Computing Paradigms: A Fully Working Proof of Concept,Antonio Marsico; Attilio Broglio; Massimo Vecchio; Federico Michele Facca,,,dss2015.txt
+1,2015,paper,Privacy Preservation in Ubiquitous Network,Swarnali Hazra; S. K. Setua,,,dss2015.txt
+1,2015,paper,"Design and Development of Integrated, Secured and Intelligent Architecture for Internet of Things and Cloud Computing",T. Daisy Premila Bai; S. Albert Rabara,,,dss2015.txt
+1,2015,paper,Distributed Cloud Bursting Model Based on Peer-to-Peer Overlay,Andrii Zhygmanovskyi; Norihiko Yoshida,,,dss2015.txt
+2,2016,paper,Distributed Machine Learning with Self-Organizing Mobile Agents for Earthquake Monitoring,Stefan Bosse,,,dss2016.txt
+2,2016,paper,Logistic Regression Multinomial for Arrhythmia Detection,Omar Behadada; Marcello Trovati; Mohammed Amine Chikh; Nik Bessis; Yannis Korkontzelos,,,dss2016.txt
+2,2016,paper,Sustainable Consumerism via Self-Regulation,Johannes Klinglmayr; Bernhard Bergmair; Evangelos Pournaras,,,dss2016.txt
+3,2017,paper,Predicting Coalition Formation in South China Sea Disputes: An Analysis with an Agent-Based Model,Li Ding,,,dss2017.txt
+3,2017,paper,Instance-Based Learning for Hybrid Planning,Ashutosh Pandey; Bradley R. Schmerl; David Garlan,,,dss2017.txt
+3,2017,paper,Towards Large-Scale Material-Integrated Computing: Self-Adaptive Materials and Agents,Stefan Bosse; Dirk Lehmhus,,,dss2017.txt
+4,2018,paper,Identifying Changed or Sick Resources from Logs,Ashot N. Harutyunyan; Arnak V. Poghosyan; Naira Grigoryan; Nicholas Kushmerick; Harutyun Beybutyan,,,dss2018.txt
+4,2018,paper,Visions and Challenges in Managing and Preserving Data to Measure Quality of Life,Vero Estrada-Galiñanes; Katarzyna Wac,,,dss2018.txt
+4,2018,paper,A Tool for Online Experiment-Driven Adaptation,Ilias Gerostathopoulos; Ali Naci Uysal; Christian Prehofer; Tomás Bures,,,dss2018.txt

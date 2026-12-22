@@ -1,6 +1,6 @@
 # DSS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/DSS_atlas/**
+**Open the atlas: https://atlas-science.github.io/DSS_atlas/**
 
 A map of the people of **DSS, the International Workshop on Data-driven Self-Regulating Systems**: a workshop on cities, power networks and other systems that regulate themselves with the help of data.
 
